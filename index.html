@@ -65,6 +65,16 @@
       object-fit: cover;
     }
 
+    .card.pixel { background: #161922; }
+    .card.pixel::after { display: none; }
+
+    .card svg {
+      position: absolute;
+      inset: 12%;
+      width: 76%;
+      height: 76%;
+    }
+
     .card::after {
       content: "";
       position: absolute;
@@ -106,6 +116,37 @@
     <a class="card" href="https://greffeb.github.io/void-walker/" target="_blank" rel="noopener noreferrer">
       <img src="https://raw.githubusercontent.com/greffeb/void-walker/refs/heads/main/app/public/icone-512.png" alt="Void Walker Icon" />
       <div class="label">Void Walker</div>
+    </a>
+
+    <a class="card pixel" href="https://github.com/greffeb/claude-usage-widget" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 16 16" shape-rendering="crispEdges" role="img" aria-label="Pixel grid tray icon of Claude Usage Widget">
+        <rect x="1" y="1" width="2" height="2" fill="#545c70"/>
+        <rect x="4" y="1" width="2" height="2" fill="#545c70"/>
+        <rect x="7" y="1" width="2" height="2" fill="#545c70"/>
+        <rect x="10" y="1" width="2" height="2" fill="#545c70"/>
+        <rect x="13" y="1" width="2" height="2" fill="#545c70"/>
+        <rect x="1" y="4" width="2" height="2" fill="#545c70"/>
+        <rect x="4" y="4" width="2" height="2" fill="#545c70"/>
+        <rect x="7" y="4" width="2" height="2" fill="#545c70"/>
+        <rect x="10" y="4" width="2" height="2" fill="#545c70"/>
+        <rect x="13" y="4" width="2" height="2" fill="#545c70"/>
+        <rect x="1" y="7" width="2" height="2" fill="#545c70"/>
+        <rect x="4" y="7" width="2" height="2" fill="#545c70"/>
+        <rect x="7" y="7" width="2" height="2" fill="#ffffff"/>
+        <rect x="10" y="7" width="2" height="2" fill="#545c70"/>
+        <rect x="13" y="7" width="2" height="2" fill="#545c70"/>
+        <rect x="1" y="10" width="2" height="2" fill="#34e0a1"/>
+        <rect x="4" y="10" width="2" height="2" fill="#545c70"/>
+        <rect x="7" y="10" width="2" height="2" fill="#545c70"/>
+        <rect x="10" y="10" width="2" height="2" fill="#545c70"/>
+        <rect x="13" y="10" width="2" height="2" fill="#545c70"/>
+        <rect x="1" y="13" width="2" height="2" fill="#34e0a1"/>
+        <rect x="4" y="13" width="2" height="2" fill="#34e0a1"/>
+        <rect x="7" y="13" width="2" height="2" fill="#34e0a1"/>
+        <rect x="10" y="13" width="2" height="2" fill="#34e0a1"/>
+        <rect x="13" y="13" width="2" height="2" fill="#34e0a1"/>
+      </svg>
+      <div class="label">Claude Usage Widget</div>
     </a>
   </div>
 
